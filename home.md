@@ -28,6 +28,118 @@
              수 있습니다.(미정)
 
 ## 프로젝트 구성:
+### 백엔드 
+└── back
+    ├── index.ts
+    ├── logs
+    │   ├── 2023-08-15.exception.log
+    │   ├── error
+    │   │   ├── 2023-08-15.error.log
+    │   │   ├── 2023-08-16.error.log
+    │   │   ├── 2023-08-17.error.log
+    │   │   └── 2023-08-18.error.log
+    │   ├── http
+    │   │   ├── 2023-08-15.http.log
+    │   │   ├── 2023-08-16.http.log
+    │   │   ├── 2023-08-17.http.log
+    │   │   └── 2023-08-18.http.log
+    │   └── info
+    │       ├── 2023-08-15.info.log
+    │       ├── 2023-08-16.info.log
+    │       ├── 2023-08-17.info.log
+    │       └── 2023-08-18.info.log
+    ├── package-lock.json
+    ├── package.json
+    ├── src
+    │   ├── app.ts
+    │   ├── config
+    │   │   ├── logger.ts
+    │   │   └── passport.ts
+    │   ├── controllers
+    │   │   ├── beachController.js
+    │   │   ├── reviewController.ts
+    │   │   └── userController.ts
+    │   ├── db
+    │   │   ├── index.ts
+    │   │   ├── models
+    │   │   │   ├── Beach.js
+    │   │   │   ├── Review.ts
+    │   │   │   └── User.ts
+    │   │   └── schemas
+    │   │       ├── beach.js
+    │   │       ├── beachSchema.js
+    │   │       ├── reviewSchema.ts
+    │   │       └── userSchema.ts
+    │   ├── express.d.ts
+    │   ├── interfaces
+    │   │   └── review.ts
+    │   ├── middlewares
+    │   │   ├── authenticateJwt.ts
+    │   │   ├── authenticateLocal.ts
+    │   │   ├── errorMiddleware.js
+    │   │   └── uploadMiddleware.js
+    │   ├── routes
+    │   │   ├── authRouter.ts
+    │   │   ├── beachRouter.js
+    │   │   ├── reviewRouter.ts
+    │   │   └── userRouter.ts
+    │   ├── services
+    │   │   ├── authenticateService.js
+    │   │   ├── beachService.js
+    │   │   ├── reviewService.ts
+    │   │   └── userService.ts
+    │   ├── swagger
+    │   │   ├── authSwagger.ts
+    │   │   ├── reviewSwagger.ts
+    │   │   ├── swagger.ts
+    │   │   └── userSwagger.ts
+    │   ├── types
+    │   │   ├── index.d.ts
+    │   │   └── user.ts
+    │   └── utils
+    │       ├── gittest
+    │       ├── uploads
+    │       │   └── storage.js
+    │       └── validators
+    │           ├── reviewValidator.ts
+    │           └── userValidator.ts
+    ├── tsconfig.json
+    └── yarn.lock
+
+### 프론트 
+└── front
+    ├── README.md
+    ├── package-lock.json
+    ├── package.json
+    ├── public
+    │   ├── index.html
+    │   └── manifest.json
+    ├── src
+    │   ├── Api.js
+    │   ├── App.js
+    │   ├── App.scss
+    │   ├── Reducer.js
+    │   ├── components
+    │   │   ├── Avatar.js
+    │   │   ├── Buttons.js
+    │   │   ├── Footer.js
+    │   │   ├── History.js
+    │   │   ├── Map.js
+    │   │   ├── ModalWrapper.js
+    │   │   ├── NavBar.js
+    │   │   ├── ReviewCard.js
+    │   │   └── SearchBar.js
+    │   ├── index.js
+    │   └── pages
+    │       ├── Login.js
+    │       ├── Main.js
+    │       ├── MyProfile.js
+    │       ├── Network.js
+    │       ├── Profile.js
+    │       ├── Search.js
+    │       └── SignUp.js
+    └── yarn.lock
+
 
 ## 와이어 프레임:
 ![image](uploads/876e5f05bab9dafa18b32c7446a01d2f/image.png)
