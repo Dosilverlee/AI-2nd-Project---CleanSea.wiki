@@ -48,7 +48,7 @@
 ![image](uploads/876e5f05bab9dafa18b32c7446a01d2f/image.png)
 
 ## 스토리보드:
-![1](uploads/27a03bdc23fbaa1ae69edeee8e9d1e44/1.png)
+![2.](uploads/9fad8ec275cfb1134c6cb41fc2d316df/2..png)
 
 ### 페이지 별 상세정보와 기능
     join페이지
