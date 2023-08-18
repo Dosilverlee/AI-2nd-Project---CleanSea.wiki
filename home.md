@@ -47,16 +47,6 @@
 ## 와이어 프레임:
 ![image](uploads/876e5f05bab9dafa18b32c7446a01d2f/image.png)
 
-## 스토리보드:
-![2.](uploads/9fad8ec275cfb1134c6cb41fc2d316df/2..png)
-
-### 페이지 별 상세정보와 기능
-    join페이지
-    login페이지
-    main페이지
-    my페이지
-    user페이지
-    network페이지
 ## 시나리오:
     1. 사용자가 메인 페이지에 접속합니다.
     2. 사용자는 지도를 확인하거나 다른 사람들이 올린 게시물들을 볼 수 있습니다.
